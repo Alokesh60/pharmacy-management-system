@@ -1,0 +1,5 @@
+C:/Users/USER/Downloads/Pharmacy-Management-System-master/build/CMakeFiles/pharmacy_gui.dir
+C:/Users/USER/Downloads/Pharmacy-Management-System-master/build/CMakeFiles/edit_cache.dir
+C:/Users/USER/Downloads/Pharmacy-Management-System-master/build/CMakeFiles/rebuild_cache.dir
+C:/Users/USER/Downloads/Pharmacy-Management-System-master/build/CMakeFiles/pharmacy_gui_autogen_timestamp_deps.dir
+C:/Users/USER/Downloads/Pharmacy-Management-System-master/build/CMakeFiles/pharmacy_gui_autogen.dir
